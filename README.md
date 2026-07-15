@@ -4,7 +4,7 @@ A simple two-player Dice Game built with **HTML, CSS, and JavaScript**. Players 
 
 ## 🚀 Live Demo
 
-🔗 https://random-dice-fliping-game.netlify.app
+🔗 https://double-flipping-dise.vercel.app
 
 ## ✨ Features
 
